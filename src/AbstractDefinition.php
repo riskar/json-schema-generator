@@ -45,6 +45,8 @@ abstract class AbstractDefinition implements \JsonSerializable
             $schema['required'] = $required;
         }
 
+        $schema['additionalProperties'] = false;
+
         return $schema;
     }
 }
